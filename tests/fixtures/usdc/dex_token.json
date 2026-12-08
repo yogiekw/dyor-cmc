@@ -1,0 +1,31 @@
+{
+  "status": {
+    "timestamp": "2026-12-05T16:20:00.000Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 12,
+    "credit_count": 1
+  },
+  "data": {
+    "id": 340801,
+    "name": "USD Coin",
+    "symbol": "USDC",
+    "contract_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "platform": {
+      "slug": "solana",
+      "name": "Solana"
+    },
+    "total_supply": 7654321098.0,
+    "circulating_supply": 7654321098.0,
+    "market_cap": 7654321098.0,
+    "fully_diluted_market_cap": 7654321098.0,
+    "price": 1.0001,
+    "volume_24h": 285400000.0,
+    "percent_change_1h": 0.01,
+    "percent_change_24h": -0.02,
+    "percent_change_7d": 0.03,
+    "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+    "description": null,
+    "date_added": "2020-06-15T00:00:00.000Z"
+  }
+}

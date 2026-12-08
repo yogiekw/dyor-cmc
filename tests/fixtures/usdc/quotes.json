@@ -1,0 +1,30 @@
+{
+  "status": {
+    "timestamp": "2026-12-05T16:20:00.000Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 12,
+    "credit_count": 1
+  },
+  "data": {
+    "3408": {
+      "id": 3408,
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "slug": "usd-coin",
+      "cmc_rank": 6,
+      "total_supply": 7654321098.0,
+      "circulating_supply": 7654321098.0,
+      "quote": {
+        "USD": {
+          "price": 1.0001,
+          "volume_24h": 9123456789.0,
+          "market_cap": 7654321098.0,
+          "fully_diluted_market_cap": 7654321098.0,
+          "percent_change_24h": -0.02,
+          "last_updated": "2026-12-05T16:19:00.000Z"
+        }
+      }
+    }
+  }
+}

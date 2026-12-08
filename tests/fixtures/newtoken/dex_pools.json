@@ -1,0 +1,31 @@
+{
+  "status": {
+    "timestamp": "2026-12-05T16:20:00.000Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 12,
+    "credit_count": 1
+  },
+  "data": {
+    "pools": [
+      {
+        "pool_address": "FixturePumpPool1111111111111111111111111111111",
+        "dex_name": "Pump.fun",
+        "dex_slug": "pump-fun",
+        "base_token": {
+          "symbol": "RUNR",
+          "contract_address": "Bp8k7kD13a3wAWCQ5jbTRakgGsAXWiEijFAVo7mzpump"
+        },
+        "quote_token": {
+          "symbol": "SOL",
+          "contract_address": "So11111111111111111111111111111111111111112"
+        },
+        "liquidity": 3909.0,
+        "volume_24h": 0.0,
+        "fee_tier": null,
+        "price": 3.12e-05
+      }
+    ],
+    "total_count": 1
+  }
+}

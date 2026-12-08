@@ -1,0 +1,900 @@
+{
+  "pack": {
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "network": "solana",
+    "data_source": "CoinMarketCap API",
+    "api_mode": "keyed",
+    "fetched_at": "2026-12-08T13:54:03+00:00",
+    "errors": [],
+    "unavailable": [
+      "Pool creation timestamps are not exposed by the CoinMarketCap DEX API, so market age is proxied by the date CoinMarketCap first tracked the token.",
+      "Per-pool 24h buy/sell counts are not exposed by the CoinMarketCap DEX API, so the sell-pressure check does not run in this edition."
+    ],
+    "token": {
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "decimals": null,
+      "image_url": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+      "cmc_dex_id": 340801,
+      "price_usd": 1.0001,
+      "fdv_usd": 7654321098.0,
+      "market_cap_usd": 7654321098.0,
+      "total_supply": 7654321098.0,
+      "circulating_supply": 7654321098.0,
+      "volume_usd_h24": 285400000.0,
+      "volume_usd_h6": null,
+      "volume_usd_h1": null,
+      "price_change_h24": -0.02,
+      "price_change_h6": null,
+      "price_change_h1": 0.01,
+      "total_reserve_in_usd": 301700000.0,
+      "date_added": "2020-06-15T00:00:00.000Z"
+    },
+    "pools": [
+      {
+        "name": "USDC/SOL",
+        "address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+        "dex": "Raydium",
+        "created_at": null,
+        "reserve_in_usd": 180000000.0,
+        "volume_usd_h24": 150200000.0,
+        "price_change_h24": null,
+        "buys_h24": null,
+        "sells_h24": null,
+        "buyers_h24": null,
+        "sellers_h24": null
+      },
+      {
+        "name": "USDC/USDT",
+        "address": "7XawhbbxtsRcQA8KTkHT9f9nc6d69UwqCDh6U5EEbEmX",
+        "dex": "Orca",
+        "created_at": null,
+        "reserve_in_usd": 121700000.0,
+        "volume_usd_h24": 90400000.0,
+        "price_change_h24": null,
+        "buys_h24": null,
+        "sells_h24": null,
+        "buyers_h24": null,
+        "sellers_h24": null
+      }
+    ],
+    "pool_count": 2,
+    "top_pool": {
+      "name": "USDC/SOL",
+      "address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+      "dex": "Raydium",
+      "created_at": null,
+      "reserve_in_usd": 180000000.0,
+      "volume_usd_h24": 150200000.0,
+      "price_change_h24": null,
+      "buys_h24": null,
+      "sells_h24": null,
+      "buyers_h24": null,
+      "sellers_h24": null
+    },
+    "earliest_pool_created_at": "2020-06-15T00:00:00.000Z",
+    "age_source": "cmc_date_added",
+    "pool_aggregated_fields": [
+      "total DEX liquidity"
+    ],
+    "top_holders": [
+      {
+        "address": "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
+        "amount": 1650594085.070468,
+        "percentage": 20.56660895,
+        "is_contract": null,
+        "label": "Circle"
+      },
+      {
+        "address": "H8BgJgae6qhMtf7BM2JtddywSQt11WdxHHxkGLNX5hss",
+        "amount": 501447312.622,
+        "percentage": 6.24809629,
+        "is_contract": null,
+        "label": "Binance Cold Wallet"
+      },
+      {
+        "address": "DBD8hAwLDRQkTsu6EqviaYNGKPnsAMmQonxf7AH8ZcFY",
+        "amount": 149983791.49311,
+        "percentage": 1.86881682,
+        "is_contract": null,
+        "label": "CCTP Token Minter"
+      },
+      {
+        "address": "8Vkgsarud8mSc1gkzayGA7XhNQfq4wDJRxTWDgq8RaJD",
+        "amount": 148299892.123033,
+        "percentage": 1.84783522,
+        "is_contract": null,
+        "label": "Bullish.com Cold Wallet"
+      },
+      {
+        "address": "4Dg89gRmz8rUrTRiBP6XzfWJWtEuAxEYAWXn64AE3xvi",
+        "amount": 130889621.968277,
+        "percentage": 1.63090108,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF",
+        "amount": 106127503.992433,
+        "percentage": 1.32236199,
+        "is_contract": null,
+        "label": "Kraken Hot Wallet"
+      },
+      {
+        "address": "7s1da8DduuBFqGra5bJBjpnvL5E9mGzCuMk1Qkh4or2Z",
+        "amount": 104906622.841049,
+        "percentage": 1.30714965,
+        "is_contract": null,
+        "label": "Jupiter Lend: Supply Vault Owner"
+      },
+      {
+        "address": "AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49",
+        "amount": 93145576.11851,
+        "percentage": 1.16060554,
+        "is_contract": null,
+        "label": "Jupiter Labs Perpetuals Vault Authority"
+      },
+      {
+        "address": "3csuXZKah5rgpb8RiwX9XfjrMxcp3u1K9mBdCwL51spj",
+        "amount": 83147769.868364,
+        "percentage": 1.03603162,
+        "is_contract": null,
+        "label": "pump.fun: Squads Vault \"New Cold SOL1\""
+      },
+      {
+        "address": "E1bQJ8eMMn3zmeSewW3HQ8zmJr7KR75JonbwAtWx2bux",
+        "amount": 82653190.079756,
+        "percentage": 1.0298691,
+        "is_contract": null,
+        "label": " CCTP Token Minter 2"
+      },
+      {
+        "address": "F6ZjiBm1WgVXzez5vxHeBDgaVPQRfLyFb7GFwXvyZVxD",
+        "amount": 70117912.905315,
+        "percentage": 0.87367797,
+        "is_contract": null,
+        "label": "pump.fun: Squads Vault \"New Cold SOL1\""
+      },
+      {
+        "address": "2GAPBYrsxR8pUaDaWGKkAJUf6DcBZrxMjpZ423kLDia1",
+        "amount": 50474811.639694,
+        "percentage": 0.62892247,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "9DrvZvyWh1HuAoZxvYWMvkf2XCzryCpGgHqrMjyDWpmo",
+        "amount": 39341252.282322,
+        "percentage": 0.49019693,
+        "is_contract": null,
+        "label": "Kamino Reserve 1"
+      },
+      {
+        "address": "81w96XvKAZZFmmuzaohSQUyxtGnAPJmkjwoBFBmtytUj",
+        "amount": 33425948.0001,
+        "percentage": 0.4164915,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "41zCUJsKk6cMB94DDtm99qWmyMZfp4GkAhhuz4xTwePu",
+        "amount": 30661172.319038,
+        "percentage": 0.38204205,
+        "is_contract": null,
+        "label": "Circle Treasury"
+      },
+      {
+        "address": "9wZ4ngHgHw5BuEuHNS7PFQ8EYM3aHefesHQMpQRxybpR",
+        "amount": 29399990.012026,
+        "percentage": 0.36632756,
+        "is_contract": null,
+        "label": "Squad Vault \"PS1-SOL\" (9wZ4n)"
+      },
+      {
+        "address": "3Ln6KEgLoMR2xFHfqtYazP7CxFQPDtUVVtwCVsLKVfmV",
+        "amount": 28152318.545501,
+        "percentage": 0.35078141,
+        "is_contract": null,
+        "label": "BingX: Cold Wallet"
+      },
+      {
+        "address": "6fJxHzqAvnmsfb61Hkh7dNtUqLCaZdBtCvYq5X8BqHYj",
+        "amount": 27500010.001392,
+        "percentage": 0.34265357,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "3taxccqkMUPqkuKMAxR7hXLGDMTeoaiX7eNbQxpneRo1",
+        "amount": 27073267.427425,
+        "percentage": 0.3373363,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "FCALJ4edD2suu7Aii6thUyh8uetn61U2g5ymZsNMXMF6",
+        "amount": 25143598.652131,
+        "percentage": 0.31329239,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "21TNeLp92vZsTbuPYfkaQ9gQeJdZqoEBbxy8VEyaV1jj",
+        "amount": 25000000.01011,
+        "percentage": 0.31150313,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "6ur7v6AXNpnHeEb6xuk7PyezvZ1i5GrgYyWZkNCpzbRz",
+        "amount": 24590285.418437,
+        "percentage": 0.30639803,
+        "is_contract": null,
+        "label": "Ember Program: State Vault"
+      },
+      {
+        "address": "5DWSpTzVRbTCNFpsx3F6Bf9xCRnbekahsqaiYGcXP3ug",
+        "amount": 23158000.004817,
+        "percentage": 0.28855158,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "8zmH3pGC7N653o2NYGeqb8egyKgNtg8oWHqN18LeTZ1E",
+        "amount": 20542732.621851,
+        "percentage": 0.25596502,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "4K2Lse4uGc67xdutKrsmf4WgGcRevJ52YH4JaSfRrQS9",
+        "amount": 20196092.23382,
+        "percentage": 0.25164584,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "smHcuBpWi4PUo4eMH17suBULzZC3r2HML9JnfJSGZgu",
+        "amount": 20000000.019,
+        "percentage": 0.2492025,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "3NZuxdx5si74TdDygNFE3bvrYuYXwsdKYreXAiJc5hhJ",
+        "amount": 20000000.018,
+        "percentage": 0.2492025,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "EDpCWJ9UTfphkPt4VoNP6H2kc7pA6ZkKjEzMHUnYx39z",
+        "amount": 20000000.018,
+        "percentage": 0.2492025,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "ETUSFDFz3EH4usBu3UZk2Fh5G5xuYF2KroaCFThZbwNr",
+        "amount": 20000000.018,
+        "percentage": 0.2492025,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "EWWfXKBgvnu8cyioXodqht79e9goknYJkkSHU8RE39Us",
+        "amount": 20000000.018,
+        "percentage": 0.2492025,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "5kwCMKjE3Krvs7cHfcQ9kBkGyPQphd3oJ4KnsXcpMoVc",
+        "amount": 20000000.0,
+        "percentage": 0.2492025,
+        "is_contract": null,
+        "label": "Pacifica: Vault"
+      },
+      {
+        "address": "GThUX1Atko4tqhN2NaiTazWSeFWMuiUvfFnyJyUghFMJ",
+        "amount": 18701434.385615,
+        "percentage": 0.23302221,
+        "is_contract": null,
+        "label": "Raydium Upgrade Authority"
+      },
+      {
+        "address": "AoUt3B96pRF1ikwyuYjjKzjdZQpQakPNEF95R5knYmyN",
+        "amount": 18557659.549745,
+        "percentage": 0.23123076,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "8Lj26EwG5UvNV7zTXAb3irtRmUqMnGjv22oxx9YAZBVb",
+        "amount": 18065586.537587,
+        "percentage": 0.22509947,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "22D4D68xv6Wm6JtsUbVf2uZVBNLHsvQjLD5R1S8RRPcD",
+        "amount": 17883912.974942,
+        "percentage": 0.22283579,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "F9hQnzewTcaTY8Z8wT7zBuGqX5aUQ3jes2bs4x7evasz",
+        "amount": 17800095.518502,
+        "percentage": 0.22179142,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "6FEVkH17P9y8Q9aCkDdPcMDjvj7SVxrTETaYEm8f51Jy",
+        "amount": 17679189.656281,
+        "percentage": 0.22028492,
+        "is_contract": null,
+        "label": "Crypto.com Hot Wallet 1"
+      },
+      {
+        "address": "CTDLvGGXnoxvqLyTpGzdGLg9pD6JexKxKXSV8tqqo8bN",
+        "amount": 17385959.699881,
+        "percentage": 0.21663123,
+        "is_contract": null,
+        "label": "GMTrade: Store"
+      },
+      {
+        "address": "6Q5fkebL5PREkdnk276wXZNkA9XYXaBcCJNdXvTsSNjz",
+        "amount": 16668960.872024,
+        "percentage": 0.20769734,
+        "is_contract": null,
+        "label": "Squad Vault \"+\" (6Q5fk)"
+      },
+      {
+        "address": "8u9xNSyadst5TZwauvEytkekLPKs1CBHH92tmu4w4mP6",
+        "amount": 15819189.672752,
+        "percentage": 0.19710908,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "Bc5bth4Mn2n8DX1etZwvnq3uDEGg479s2D24TCEsnXHf",
+        "amount": 15683874.941821,
+        "percentage": 0.19542305,
+        "is_contract": null,
+        "label": "Bullish.com: Hot Wallet"
+      },
+      {
+        "address": "67YrJ7btghv4StTChwoTLMrSaEQDHKdAkEp671omhCe4",
+        "amount": 15151936.410217,
+        "percentage": 0.18879502,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "DC8FytNEBKj12rKtBSoAQqHgyp3XjbWy47bxJbBMDxK8",
+        "amount": 14999999.042392,
+        "percentage": 0.18690187,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+        "amount": 14722381.149467,
+        "percentage": 0.18344271,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "APXYaHeun5H3iiDVpnqdq1N9Vrro6tGxzsnG5objzYdL",
+        "amount": 14610506.366933,
+        "percentage": 0.18204874,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "8ZPaybdHeNwpoxmU1ALcbLoE3eK443Jq4emk82VCscag",
+        "amount": 13792330.056262,
+        "percentage": 0.17185416,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "7LXYHBkwLjojcg4Xh3MxoqjcmKWegWXTffPj8ymtvf1G",
+        "amount": 13711769.482811,
+        "percentage": 0.17085036,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "DzTbd9KkNWC2tWvmhjwE2rUGi9kAK6xdps9ZdiR4MLBK",
+        "amount": 13333340.012001,
+        "percentage": 0.16613509,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "3nGBxV5piMnoUAqNUqaqhDZTpEGZm2cCZYNPndHNvGtt",
+        "amount": 13333320.011998,
+        "percentage": 0.16613484,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "CnXMWB8W7bcnADsZsJAJYkcuu8jr392ZFvxDBiumW3ww",
+        "amount": 13327228.885573,
+        "percentage": 0.16605894,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "43DbAvKxhXh1oSxkJSqGosNw3HpBnmsWiak6tB5wpecN",
+        "amount": 12913370.375464,
+        "percentage": 0.16090221,
+        "is_contract": null,
+        "label": "Backpack Exchange"
+      },
+      {
+        "address": "BqCfmajD8Z67KrVE8i4XN43vyPS9hppFAt5dPZFFaMfu",
+        "amount": 12798848.975271,
+        "percentage": 0.15947526,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "E7sUocNi9dYwGuqMnUzPMAvdQ3g31pUbHCLw1M92ztjY",
+        "amount": 12659191.406119,
+        "percentage": 0.15773511,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "FhMXxF9cLfmobRotEd4L92fUfmTbxcYCiQwyiQQxzvoe",
+        "amount": 12156715.012527,
+        "percentage": 0.15147419,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "HuzLiybGZJ9Z9QvoQfe31ZgcTpRk6ZiATRx1yoUiQVvv",
+        "amount": 12000000.021359,
+        "percentage": 0.1495215,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "48pxxhZbC3vxPsxZaV1JuJnHtk8whQsATddxa1eMXh2X",
+        "amount": 11617247.100069,
+        "percentage": 0.14475235,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "G9X7F4JzLzbSGMCndiBdWNi5YzZZakmtkdwq7xS3Q3FE",
+        "amount": 11470754.009751,
+        "percentage": 0.14292703,
+        "is_contract": null,
+        "label": "Stake.com Hot Wallet"
+      },
+      {
+        "address": "BUp6KGcpbtoAirbP7HuhvHAWswsVqPjvqswKgEQjnBUN",
+        "amount": 11430000.015967,
+        "percentage": 0.14241923,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "9RqDTfwCx2SgxsvKpspQHc38HUo3B6hRd3oR9JR966Ps",
+        "amount": 11226026.373075,
+        "percentage": 0.13987769,
+        "is_contract": null,
+        "label": "Orca (USDG-USDC) Market"
+      },
+      {
+        "address": "9XSo3cfi3aG6P4FmTbFNag6SBcW1hdeq5VZo8DvnU5fH",
+        "amount": 11206692.081962,
+        "percentage": 0.13963679,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "EUTaB8u5eSLyi7D4EK24b5eUyfUEJcqsRtw3woR2bZwN",
+        "amount": 11206228.159347,
+        "percentage": 0.13963101,
+        "is_contract": null,
+        "label": "Squads Vault \"Liquidity 1\" (EUTaB)"
+      },
+      {
+        "address": "Gem2VAypSg7Ai7vjDKPTtqFahpoQWkfgVkyzx3rPoTka",
+        "amount": 10992944.341804,
+        "percentage": 0.13697346,
+        "is_contract": null,
+        "label": "Bybit Wallet 14"
+      },
+      {
+        "address": "HfJQm2Q8wCHVGfsWxLdH3bpd6RQhabPu2ue26YGQvDAE",
+        "amount": 10412387.398208,
+        "percentage": 0.12973965,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "A77HErqtfN1hLLpvZ9pCtu66FEtM8BveoaKbbMoZ4RiR",
+        "amount": 10381407.243722,
+        "percentage": 0.12935363,
+        "is_contract": null,
+        "label": "Bitget Exchange"
+      },
+      {
+        "address": "EWYyMDjJB52wW1rpMCa3J62JY6gT28FV6e1dneKUD7Fe",
+        "amount": 10368733.741978,
+        "percentage": 0.12919572,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "HvYbtgLSNkPRPUCCpQYaW77YafKahbZ7E9T5whuh3c9A",
+        "amount": 10000105.511102,
+        "percentage": 0.12460257,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "CooQyPGEt7zeMxJvqeVTAdKoixnu2sUiwVBArm6ZPdUx",
+        "amount": 10000000.031392,
+        "percentage": 0.12460125,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "2uCuATuUwALajrczHVrb9f2hZHczqExgqBwD9wyVyvfQ",
+        "amount": 10000000.021392,
+        "percentage": 0.12460125,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "Dpfz8BDBmFCSXvsyi468YQZCtNbJXa4KQq3a82DLugvo",
+        "amount": 10000000.0,
+        "percentage": 0.12460125,
+        "is_contract": null,
+        "label": "Squad Vault \"Magna Wormhole\" (Dpfz8)"
+      },
+      {
+        "address": "F14nTPaWq2HAvHzD3cb2JMxJ56vnYFpyH7r4y3yCKfwA",
+        "amount": 10000000.0,
+        "percentage": 0.12460125,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "47pJ2B6gAN4f1o4257dptHnsPa2pLAhE6LQwZyXgsQ2H",
+        "amount": 9957047.621972,
+        "percentage": 0.12406606,
+        "is_contract": null,
+        "label": "Fireblocks Custody (47pJ2)"
+      },
+      {
+        "address": "2x4fzH8qzXQw923imiuc1sobuds1vT2TfNeomndfBAuh",
+        "amount": 9655304.190213,
+        "percentage": 0.1203063,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "Anu1hGC9kFCtuBy6FC96xXBMdiDshP8cRVUpRuJePPGD",
+        "amount": 9186420.615242,
+        "percentage": 0.11446395,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1",
+        "amount": 9114916.605287,
+        "percentage": 0.113573,
+        "is_contract": null,
+        "label": "Raydium Authority V4"
+      },
+      {
+        "address": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+        "amount": 9077661.57988,
+        "percentage": 0.1131088,
+        "is_contract": null,
+        "label": "Orca (PYUSD-USDC) Market"
+      },
+      {
+        "address": "5g7yNHyGLJ7fiQ9SN9mf47opDnMjc585kqXWt6d7aBWs",
+        "amount": 8963529.405928,
+        "percentage": 0.1116867,
+        "is_contract": null,
+        "label": "Coinbase Hot Wallet"
+      },
+      {
+        "address": "J7B7ifpGCAoaV8iKqb7ZuRf8cGRGEecJc4wiVF36UMdR",
+        "amount": 8900000.021321,
+        "percentage": 0.11089511,
+        "is_contract": null,
+        "label": "Squad Vault \"P1\" (J7B7i)"
+      },
+      {
+        "address": "3ESUFCnRNgZ7Mn2mPPUMmXYaKU8jpnV9VtA17M7t2mHQ",
+        "amount": 8648466.705752,
+        "percentage": 0.10776098,
+        "is_contract": null,
+        "label": "Meteora (USDC) Vault Authority"
+      },
+      {
+        "address": "CKW82CT7QtJUDkxCa6sSHZ3UXvUSu6EuGDXUtKyXgn67",
+        "amount": 8356030.567853,
+        "percentage": 0.10411719,
+        "is_contract": null,
+        "label": "Ondo: Usdon Manager State"
+      },
+      {
+        "address": "GL8T72PKygWaYrLKtSteN9UUvYYnuC8azNDunk4eaqqQ",
+        "amount": 8208300.0,
+        "percentage": 0.10227645,
+        "is_contract": null,
+        "label": "KuCoin Cold Wallet (GL8T7)"
+      },
+      {
+        "address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+        "amount": 8167168.051406,
+        "percentage": 0.10176394,
+        "is_contract": null,
+        "label": "Pump.fun AMM (PUMP-USDC) Market"
+      },
+      {
+        "address": "AG6hQFnxRQrd5KFqCWh82cvCkzu3QpgPsQRWkTgtzp5g",
+        "amount": 8144902.491421,
+        "percentage": 0.1014865,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "FVVUPkXtkiwYz8epMSGMgNwZNVKcyyWfN9iQSJ9z5SX4",
+        "amount": 8031430.295196,
+        "percentage": 0.10007263,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "JDKKh2a4tCaN5UZ7fz7MgfngLFp4mX92GUHMqDQgPoJd",
+        "amount": 7979607.599866,
+        "percentage": 0.09942691,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "J46qrJyJipe3Vk4bKue4kKj7HvEH2sXwNCMu7iAAntxp",
+        "amount": 7919372.000167,
+        "percentage": 0.09867637,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "45YnzauhsBM8CpUz96Djf8UG5vqq2Dua62wuW9H3jaJ5",
+        "amount": 7481237.015753,
+        "percentage": 0.09321715,
+        "is_contract": null,
+        "label": "OnRe: Controlled Collateral Vault"
+      },
+      {
+        "address": "7FPHLQazF3cHpkrcA6iRAJjiKBVdhTerJjKuGUzfetcf",
+        "amount": 7466675.731547,
+        "percentage": 0.09303571,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "7Wpp33Dn5KKUFjaij4zKYy1XZ9kdBtHjUatAT6NcjjGt",
+        "amount": 7258035.002464,
+        "percentage": 0.09043602,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "7nRzFXXSLBpGxMVdEo61nf9tL3ZT97h654fYTfsbhx9E",
+        "amount": 7250000.033077,
+        "percentage": 0.09033591,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "5fHh6V9G6o6eUyNZ2BE4qwcGaHAiz3Gwu3PpeGzZj5zo",
+        "amount": 7180322.846864,
+        "percentage": 0.08946772,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "BmFdpraQhkiDQE6SnfG5omcA1VwzqfXrwtNYBwWTymy6",
+        "amount": 7174906.705429,
+        "percentage": 0.08940024,
+        "is_contract": null,
+        "label": "KuCoin 2"
+      },
+      {
+        "address": "CmYYioEdU3TmzLZw6wYGF6ER9FWqtJzmVo9vXgzUjJ3n",
+        "amount": 7174211.898742,
+        "percentage": 0.08939158,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "6HStHSVR62LezEnnavFjaP5xpZuLdmaZ3MwZgpUURYyk",
+        "amount": 7128311.727336,
+        "percentage": 0.08881966,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "BfKqNYd84rTauYH5zmhubUpEX4NrTf8JRJTgoXsq48z6",
+        "amount": 7083649.313991,
+        "percentage": 0.08826316,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "CMth6wnNYKr4yaLWWioD4stRxk7ypX4gomqsdzArA5oR",
+        "amount": 7063354.066237,
+        "percentage": 0.08801028,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "AdB5E9PCHYTuo8BdQcwkVPfWPDrZss6s1nGU7WLxxL38",
+        "amount": 7038749.790955,
+        "percentage": 0.0877037,
+        "is_contract": null,
+        "label": "Squad Vault \" USDC 7\" (AdB5E)"
+      },
+      {
+        "address": "DAWHnvWhhjZjRh5eLmZtMuBf3YB1rphy1NUKgGAcfG3d",
+        "amount": 6944075.861237,
+        "percentage": 0.08652405,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "3uyLs2M9yC2J9L3rKQzjQn38ueBFi6s6buwjj8C1h2Yr",
+        "amount": 6900000.047761,
+        "percentage": 0.08597486,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "8aeuiCGuMNSctZn7dGkyfcXSv2qr6TRiBuzjsXjVVJgJ",
+        "amount": 6866198.971951,
+        "percentage": 0.0855537,
+        "is_contract": null,
+        "label": ""
+      },
+      {
+        "address": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+        "amount": 6798801.9402,
+        "percentage": 0.08471392,
+        "is_contract": null,
+        "label": "Wintermute trading"
+      }
+    ],
+    "security": {
+      "overall_risk_score": null,
+      "risk_level": "safe",
+      "contract_verified": null,
+      "audited": null,
+      "can_mint": true,
+      "can_pause": null,
+      "can_blacklist": null,
+      "can_modify_fees": false,
+      "is_renounced": null,
+      "is_honeypot": null,
+      "has_high_tax": false,
+      "buy_tax_percent": 0.0,
+      "sell_tax_percent": 0.0,
+      "liquidity_locked": null,
+      "liquidity_locked_percent": null,
+      "sec_top_10_percent": null,
+      "sec_top_100_percent": null,
+      "sec_holder_count": null,
+      "warnings": [
+        "Mintable function means token total supply can be increased, which may affect token price."
+      ],
+      "scan_source": "BINANCE",
+      "freeze_authority_scan": false
+    },
+    "info": {
+      "description": "USD Coin (USDC) is a stablecoin pegged to the US dollar, issued by Circle.",
+      "websites": [
+        "https://www.circle.com/"
+      ],
+      "twitter_handle": "circle",
+      "telegram_handle": null,
+      "discord_url": null,
+      "holder_count": 9871507,
+      "dist_top_10": 38.01827626,
+      "dist_top_25": 43.93406201,
+      "dist_top_50": 49.18262401,
+      "dist_top_100": 54.91377496,
+      "mint_authority": true,
+      "freeze_authority": false,
+      "is_honeypot": null
+    },
+    "coin": {
+      "id": 3408,
+      "slug": "usd-coin",
+      "market_cap_rank": 6,
+      "categories": [
+        "stablecoin",
+        "usd",
+        "asset-backed-stablecoin"
+      ],
+      "genesis_date": null,
+      "ath_usd": null,
+      "ath_change_percentage": null,
+      "atl_usd": null
+    },
+    "credits_used": 7
+  },
+  "score": {
+    "risk_score": 45,
+    "grade": "HIGH",
+    "flags": [
+      {
+        "code": "holder_concentration",
+        "severity": "high",
+        "title": "High holder concentration",
+        "detail": "Top 10 holders control 38.0% of supply. For established tokens this figure typically includes exchange, treasury and vesting wallets, which this API tier does not label.",
+        "points": 20
+      },
+      {
+        "code": "whale_holder",
+        "severity": "high",
+        "title": "Single dominant holder",
+        "detail": "The largest single wallet holds 20.6% of supply.",
+        "points": 20
+      },
+      {
+        "code": "mint_authority",
+        "severity": "low",
+        "title": "Mint authority still active",
+        "detail": "New supply can still be minted by the authority holder. This is the issuer's regulatory design for a fiat-backed stablecoin.",
+        "points": 5
+      }
+    ],
+    "positives": [
+      {
+        "code": "many_holders",
+        "title": "Broad holder base",
+        "detail": "9,871,507 holder wallets reported."
+      },
+      {
+        "code": "deep_liquidity",
+        "title": "Deep liquidity",
+        "detail": "Total DEX liquidity is $301,700,000."
+      },
+      {
+        "code": "established",
+        "title": "Established market",
+        "detail": "CoinMarketCap tracking start is 6.5 years old."
+      },
+      {
+        "code": "cmc_listed",
+        "title": "Listed on CoinMarketCap",
+        "detail": "CoinMarketCap asset id 3408, ranked #6 by market cap."
+      },
+      {
+        "code": "has_website",
+        "title": "Project website listed",
+        "detail": "https://www.circle.com/"
+      }
+    ],
+    "derived": {
+      "liquidity_fdv_pct": 3.9415644593069303,
+      "volume_fdv_ratio": 0.03728612849473643,
+      "age_days": 2367.5792039914118,
+      "top_pool_liquidity_share_pct": 59.66191581040769
+    }
+  }
+}

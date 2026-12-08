@@ -1,0 +1,31 @@
+{
+  "status": {
+    "timestamp": "2026-12-05T16:20:00.000Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 12,
+    "credit_count": 1
+  },
+  "data": {
+    "id": 990001,
+    "name": "Runner Token",
+    "symbol": "RUNR",
+    "contract_address": "Bp8k7kD13a3wAWCQ5jbTRakgGsAXWiEijFAVo7mzpump",
+    "platform": {
+      "slug": "solana",
+      "name": "Solana"
+    },
+    "total_supply": 1000000000.0,
+    "circulating_supply": 1000000000.0,
+    "market_cap": 31200.0,
+    "fully_diluted_market_cap": 31200.0,
+    "price": 3.12e-05,
+    "volume_24h": 0.0,
+    "percent_change_1h": -12.5,
+    "percent_change_24h": -64.2,
+    "percent_change_7d": null,
+    "logo": null,
+    "description": null,
+    "date_added": "2026-12-05T10:00:00.000Z"
+  }
+}

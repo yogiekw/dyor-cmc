@@ -1,0 +1,31 @@
+{
+  "status": {
+    "timestamp": "2026-12-05T16:20:00.000Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 12,
+    "credit_count": 1
+  },
+  "data": {
+    "holders": [
+      {
+        "walletAddress": "FixtureDevWallet11111111111111111111111111111",
+        "balance": 620000000.0,
+        "percent": 62.0,
+        "publicName": null
+      },
+      {
+        "walletAddress": "FixtureWalletB1111111111111111111111111111111",
+        "balance": 215000000.0,
+        "percent": 21.5,
+        "publicName": null
+      },
+      {
+        "walletAddress": "FixtureWalletC1111111111111111111111111111111",
+        "balance": 165000000.0,
+        "percent": 16.5,
+        "publicName": null
+      }
+    ]
+  }
+}

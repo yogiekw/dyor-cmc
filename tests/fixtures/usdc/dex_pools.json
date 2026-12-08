@@ -1,0 +1,48 @@
+{
+  "status": {
+    "timestamp": "2026-12-05T16:20:00.000Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 12,
+    "credit_count": 1
+  },
+  "data": {
+    "pools": [
+      {
+        "pool_address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+        "dex_name": "Raydium",
+        "dex_slug": "raydium",
+        "base_token": {
+          "symbol": "USDC",
+          "contract_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        "quote_token": {
+          "symbol": "SOL",
+          "contract_address": "So11111111111111111111111111111111111111112"
+        },
+        "liquidity": 180000000.0,
+        "volume_24h": 150200000.0,
+        "fee_tier": 0.25,
+        "price": 1.0001
+      },
+      {
+        "pool_address": "7XawhbbxtsRcQA8KTkHT9f9nc6d69UwqCDh6U5EEbEmX",
+        "dex_name": "Orca",
+        "dex_slug": "orca",
+        "base_token": {
+          "symbol": "USDC",
+          "contract_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+        },
+        "quote_token": {
+          "symbol": "USDT",
+          "contract_address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+        },
+        "liquidity": 121700000.0,
+        "volume_24h": 90400000.0,
+        "fee_tier": 0.01,
+        "price": 1.0
+      }
+    ],
+    "total_count": 2
+  }
+}
